@@ -1,2 +1,2 @@
-79e3bb60b5ccd6d23edc98048265b7664feef664b8e71137802f5ee5be7b8fa7  Am-I-Nima-Russian-Setup.exe
-a7ecc35ab7eed0fd8569cff8e608723bb826489a05eafbb02efd8cbd522062a9  Am-I-Nima-Russian-Setup-v1.20.zip
+61cdca9c47dc67ab2e348e1fec43d037bcb49c17825538577ca9d61fbf5103f9  Am-I-Nima-Russian-Setup.exe
+df611526b5e4d15dac60c41c2d989ebc24c7df35a5cd04f224c15fa1857c1044  Am-I-Nima-Russian-Setup-v1.21.zip
